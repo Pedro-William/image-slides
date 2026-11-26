@@ -52,18 +52,18 @@ Os dados dos slides ficam em `src/data/slides.js`. Para alterar títulos ou curi
 
 ## Checkpoints da atividade
 
-| # | Etapa | Commit sugerido / realizado |
-|---|-------|-----------------------------|
+| # | Etapa | Commit |
+|---|-------|--------|
 | 01 | Preparar ambiente React e Vite | `chore: initialize image slider with vite` |
+| 04 | Instalar e configurar Tailwind v4 | `chore: configure tailwind vite plugin` |
 | 02 | Estruturar a página `App.jsx` | `feat: build static landing layout` |
 | 03 | Construir `ImageSlider` e `SliderControls` | `feat: create static slider components` |
-| 04 | Instalar e configurar Tailwind v4 | `chore: configure tailwind vite plugin` |
 | 05 | Estilizar layout desktop e mobile | `style: implement responsive page layout` |
 | 06 | Criar array unificado de slides | `feat: model wildlife slides` |
-| 07 | Renderizar informações com `map` e `props` | `feat: render animal slides dynamically` |
-| 08 | Navegação com `useState` e evento | `feat: implement cyclic slider navigation` |
-| 09 | Indicadores e animação suave | `feat: add slide pagination and transitions` |
-| 10 | Teclado, testes e documentação | `docs: validate slider and complete README` |
+| 07 | Renderizar com `map` e `props` | incluído em `feat: create static slider components` |
+| 08 | Navegação com `useState` e evento | incluído em `feat: build static landing layout` |
+| 09 | Indicadores e animação suave | incluído em `feat: create static slider components` e `style: implement responsive page layout` |
+| 10 | Teclado, testes e documentação | incluído em `feat: build static landing layout` e `docs: validate slider and complete README` |
 
 ## Imagens
 
